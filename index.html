@@ -1,0 +1,560 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ananya ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--fg:#fff;--accent:#ff4d6d;--accent2:#ff1493;--soft:rgba(255,77,109,.2);--glass:rgba(0,0,0,.55);--card:rgba(0,0,0,.72);--border:rgba(255,77,109,.3);--muted:#ffb6c1}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Poppins,sans-serif;color:var(--fg);background:radial-gradient(ellipse at top,rgba(255,20,147,.13),transparent 55%),#000;display:flex;align-items:center;justify-content:center;padding:150px 12px 65px;overflow-x:hidden}
+body.theme-soft{background:radial-gradient(1200px 600px at 50% 20%,rgba(255,105,180,.16),transparent 55%),#12040a}
+body:before{content:"";position:fixed;inset:-50%;background:radial-gradient(white 1px,transparent 1px);background-size:40px 40px;opacity:.2;pointer-events:none;animation:stars 80s linear infinite}
+@keyframes stars{to{transform:translate(-500px,-500px)}}
+.sparkle{position:fixed;width:3px;height:3px;background:white;border-radius:50%;animation:twinkle 2s infinite;pointer-events:none}
+@keyframes twinkle{50%{opacity:.2;transform:scale(1.8)}}
+.bgHeart{position:fixed;color:hotpink;font-size:18px;animation:floatUp 6s linear infinite;pointer-events:none}
+@keyframes floatUp{0%{transform:translateY(100vh);opacity:0}50%{opacity:1}100%{transform:translateY(-10vh);opacity:0}}
+.navbar{position:fixed;top:0;left:0;right:0;min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 16px;background:var(--glass);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);z-index:50}
+.brand{font-weight:600;color:var(--muted);white-space:nowrap}.brandBadge{margin-left:6px;padding:4px 9px;border-radius:20px;background:var(--soft);font-size:11px}
+.navLinks{display:flex;align-items:center;justify-content:flex-end;gap:5px;flex-wrap:wrap}
+.navLinks a{color:white;text-decoration:none;font-size:12px;padding:7px 8px;border-radius:15px}.navLinks a:hover{background:var(--soft)}
+button,.miniBtn{border:0;border-radius:20px;background:var(--accent);color:white;padding:10px 17px;margin:7px;cursor:pointer;font:inherit;font-size:13px;transition:.2s}
+button:hover,.miniBtn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+#pageProposal {
+  position: relative;
+  overflow: hidden;
+}
+
+#noBtn {
+  position: relative;
+  z-index: 1000;
+  transition: left 0.12s ease, top 0.12s ease;
+}
+.miniBtn{padding:7px 10px;background:rgba(255,77,109,.25);border:1px solid var(--border);font-size:11px}
+.bannerBar{position:fixed;top:70px;left:50%;transform:translateX(-50%);width:min(860px,calc(100% - 24px));padding:9px 14px;border-radius:18px;background:linear-gradient(90deg,rgba(255,77,109,.22),rgba(255,20,147,.1));border:1px solid var(--border);z-index:49;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.bannerText{font-size:12px;color:#ffd1dc;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.musicBox{display:flex;align-items:center;gap:7px;padding:5px 9px;border-radius:15px;background:rgba(0,0,0,.25);border:1px solid var(--border)}
+.musicBox span{font-size:11px;color:#ffd1dc}input[type=range]{width:90px}
+footer{position:fixed;bottom:0;left:0;right:0;height:44px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--glass);border-top:1px solid var(--border);z-index:50;font-size:12px;color:var(--muted)}
+.dot{width:4px;height:4px;border-radius:50%;background:var(--accent)}
+.progressWrap{display:flex;align-items:center;gap:7px;margin-left:5px}.progressLabel{font-size:11px;color:#ffd1dc;white-space:nowrap}.progressDots{display:flex;gap:7px}.progressDot{width:9px;height:9px;border-radius:50%;background:#ffffff40;border:1px solid var(--border);cursor:pointer}.progressDot.active,.progressDot.done{background:var(--accent);box-shadow:0 0 8px var(--accent)}
+.loveMeter{display:flex;align-items:center;gap:7px;padding:5px 8px;border:1px solid var(--border);border-radius:15px}.loveMeter span{font-size:11px;color:#ffd1dc}.meterTrack{width:75px;height:7px;background:#ffffff25;border-radius:9px;overflow:hidden}.meterFill{height:100%;width:0;background:var(--accent);transition:.4s}
+.card{position:relative;background:var(--card);backdrop-filter:blur(15px);padding:30px;border:1px solid rgba(255,77,109,.12);border-radius:28px;width:560px;max-width:calc(100% - 10px);text-align:center;box-shadow:0 0 35px rgba(255,0,100,.35);z-index:2}
+.glow{font-size:27px;color:var(--accent);text-shadow:0 0 10px var(--accent),0 0 22px var(--accent2);animation:pulse 2s infinite alternate}
+@keyframes pulse{to{transform:scale(1.04)}}
+.note{font-size:14px;color:var(--muted);margin-top:10px;line-height:1.8;font-style:italic}
+.timelineGrid{display:grid;gap:10px;margin-top:12px}.tCard,.quizBox,.storyBox{padding:13px;text-align:left;border-radius:16px;background:rgba(0,0,0,.3);border:1px solid var(--border)}
+.tTitle{font-weight:600;color:#ffd1dc;margin-bottom:5px}.tDesc,.line{font-size:13px;line-height:1.7}
+.quizQ{font-weight:600;color:#ffd1dc;margin-bottom:8px}.quizOpt{display:block;width:100%;text-align:left;margin:7px 0;background:#ffffff12;border:1px solid var(--border);border-radius:12px}
+.slideshow{width:260px;height:420px;max-width:100%;margin:auto;border-radius:18px;overflow:hidden;box-shadow:0 0 20px hotpink;position:relative}
+#mediaContainer{width:100%;height:100%;position:relative}.slideshow img,.slideshow video{width:100%;height:100%;object-fit:cover}
+.caption,.secretTap{position:absolute;left:10px;right:10px;text-align:center;color:white;background:rgba(0,0,0,.62);padding:9px;border-radius:12px;font-size:12px}.caption{bottom:12px}.secretTap{top:12px;cursor:pointer}
+#mailBox{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.95);padding:22px;border-radius:20px;width:min(430px,calc(100% - 28px));display:none;box-shadow:0 0 35px rgba(255,20,147,.45);z-index:80;border:1px solid var(--border)}
+.letterTitle{margin:0 0 10px;color:#ffd1dc}.letterPaper{margin-top:10px;padding:14px;border-radius:15px;background:#ffffff0a;border:1px solid var(--border);font-size:14px;line-height:1.8;min-height:120px;max-height:55vh;overflow:auto;text-align:left;white-space:pre-wrap}
+.storyBox{margin-top:12px}.storyActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.storyActions button{margin:0;background:rgba(255,77,109,.22);border:1px solid var(--border)}
+.proposalScene{height:260px;margin:0 auto 16px;border-radius:20px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 18%,rgba(255,105,180,.22),transparent 38%),linear-gradient(to top,rgba(255,77,109,.1),rgba(255,20,147,.03));border:1px solid var(--border)}
+.sceneHeart{position:absolute;top:12px;left:50%;transform:translateX(-50%);font-size:25px;animation:heartFloat 2s infinite}
+@keyframes heartFloat{50%{transform:translate(-50%,-8px) scale(1.15)}}
+.sceneSpark{position:absolute;color:#ffd1dc;animation:twinkle 2s infinite}.s1{left:12%;top:35px}.s2{right:14%;top:30px}.s3{left:28%;top:60px}.s4{right:28%;top:58px}
+.coupleStage{position:absolute;left:50%;bottom:65px;width:260px;height:125px;transform:translateX(-50%)}
+.person{position:absolute;bottom:0;width:75px;height:115px;transition:all 1s}.boy{left:20px;animation:boyMove 3s infinite}.girl{right:20px;animation:girlMove 2.4s infinite}
+@keyframes boyMove{50%{transform:translateY(4px) rotate(-5deg)}}@keyframes girlMove{50%{transform:translateY(-2px) rotate(1deg)}}
+.head{position:absolute;top:0;left:50%;width:24px;height:24px;border-radius:50%;transform:translateX(-50%);background:#ffd1dc}
+.body{position:absolute;top:25px;left:50%;width:4px;height:42px;transform:translateX(-50%);background:white;border-radius:5px}
+.arm,.leg{position:absolute;width:4px;background:white;border-radius:5px;transform-origin:top;transition:all 1s}
+.shirt{position:absolute;top:35px;left:50%;width:24px;height:27px;transform:translateX(-50%);background:#75baff;border-radius:7px}
+.hair{position:absolute;top:4px;left:50%;width:28px;height:17px;transform:translateX(-50%);background:#261313;border-radius:14px}
+.dress{position:absolute;top:36px;left:50%;width:31px;height:35px;transform:translateX(-50%);background:linear-gradient(#ff79b0,#ff4d6d);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.boy .arm.left{top:36px;left:27px;height:28px;transform:rotate(22deg)}.boy .arm.right{top:35px;left:48px;height:38px;transform:rotate(75deg)}
+.boy .leg.left{top:66px;left:32px;height:34px;transform:rotate(18deg)}.boy .leg.right{top:66px;left:44px;height:28px;transform:rotate(95deg)}
+.girl .arm.left{top:36px;left:27px;height:28px;transform:rotate(20deg)}.girl .arm.right{top:36px;left:45px;height:28px;transform:rotate(-14deg)}
+.girl .leg.left{top:68px;left:32px;height:34px;transform:rotate(8deg)}.girl .leg.right{top:68px;left:43px;height:34px;transform:rotate(-8deg)}
+.ring{position:absolute;left:123px;top:65px;width:14px;height:14px;border:2px solid #ffd36a;border-radius:50%;box-shadow:0 0 12px #ffd36a;animation:pulse 1.5s infinite}
+.ring:before{content:"";position:absolute;top:-7px;left:2px;width:6px;height:6px;background:#fff2a8;transform:rotate(45deg)}
+.proposalScene.accepted .boy{left:75px;animation:none}.proposalScene.accepted .girl{right:75px;animation:none}.proposalScene.accepted .ring{opacity:0}
+.sceneMessage{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);width:94%;text-align:center;font-size:13px;color:#ffd1dc;opacity:0;transition:.8s}
+.proposalScene.showMessage .sceneMessage{opacity:1}
+#toastWrap{position:fixed;right:12px;bottom:55px;z-index:120;pointer-events:none}.toast{padding:10px 14px;border-radius:14px;background:#16040d;border:1px solid var(--border);color:#ffd1dc;margin-top:8px;font-size:12px}
+.heartParticle{position:fixed;font-size:18px;pointer-events:none;z-index:200;animation:pop 1.2s ease forwards}
+@keyframes pop{to{transform:translate(var(--dx),var(--dy)) scale(1.2);opacity:0}}
+#heartCursor{position:fixed;pointer-events:none;z-index:300;font-size:16px;transform:translate(-50%,-50%)}
+#finalScreen{display:none!important}
+@media(max-width:850px){.navLinks a{display:none}.navbar{align-items:flex-start}.progressLabel{display:none}.loveMeter span{display:none}}
+@media(max-width:560px){body{padding-top:165px}.card{padding:22px 17px}.bannerBar{top:72px}.musicBox span{display:none}.progressDots{gap:5px}.progressDot{width:8px;height:8px}footer{font-size:11px}}
+</style>
+</head>
+<body>
+<div id="heartCursor">💖</div><div id="toastWrap"></div>
+<header class="navbar">
+  <div class="brand">For Ananya ❤️ <span class="brandBadge">private</span></div>
+  <div class="navLinks">
+    <a href="#" onclick="goStep(0);return false">Home</a><a href="#" onclick="goStep(1);return false">Message</a><a href="#" onclick="goStep(2);return false">Timeline</a><a href="#" onclick="goStep(3);return false">Slideshow</a><a href="#" onclick="goStep(4);return false">Letter</a><a href="#" onclick="goStep(5);return false">Story</a><a href="#" onclick="goStep(6);return false">Proposal</a>
+    <div class="progressWrap"><span class="progressLabel" id="progressLabel">Step 1/7</span><div class="progressDots" id="progressDots">
+      <span class="progressDot" data-step="0"></span><span class="progressDot" data-step="1"></span><span class="progressDot" data-step="2"></span><span class="progressDot" data-step="3"></span><span class="progressDot" data-step="4"></span><span class="progressDot" data-step="5"></span><span class="progressDot" data-step="6"></span>
+    </div></div>
+    <div class="loveMeter"><span>Love</span><div class="meterTrack"><div class="meterFill" id="meterFill"></div></div></div>
+    <button class="miniBtn" onclick="toggleTheme()" id="themeBtn">Theme 🌙</button><button class="miniBtn" id="muteBtn" onclick="toggleMute()">Mute 🔇</button><button class="miniBtn" onclick="restartJourney()">Replay 🔁</button>
+  </div>
+</header>
+<div class="bannerBar"><div class="bannerText" id="bannerText">Now: Home 🏠 • Made with love 💖</div><div class="musicBox"><span id="trackName">song.mp3</span><input type="range" min="0" max="1" step=".01" value=".7" id="volumeSlider"></div></div>
+<footer><span>✨ Made with sincerity</span><span class="dot"></span><span>Ajay</span><span class="dot"></span><span>💌</span></footer>
+
+<div class="card" id="pageHome"><h2>✨ I Made Something Special For You ✨</h2><p class="note">A tiny universe… just for you 🌙💖</p><button onclick="nextPage()">Click Here ❤️</button></div>
+
+<div class="card" id="pageMessage" style="display:none">
+  <h2 class="glow">Hii Ananya 💖</h2>
+  <div class="note">
+    I hope you're doing well! 😊<br><br>
+    I hope this little message adds a smile to your day. Sometimes, it's the simplest little things that make a day feel special. ❤️<br><br>
+  </div>
+  <button onclick="goStep(2)">Go to Timeline ✨</button><button onclick="goStep(3)">Open Slideshow 💌</button>
+</div>
+
+<div class="card" id="pageTimeline" style="display:none">
+  <h2 class="glow" style="font-size:24px">Memory Timeline 💖</h2><div class="timelineGrid" id="timelineGrid"></div>
+  <div class="quizBox"><div class="quizQ">A small question 🌷 — What do I hope we do next?</div>
+    <button class="quizOpt" onclick="answerQuiz(false)">Make big promises already 😅</button><button class="quizOpt" onclick="answerQuiz(true)">Talk more and get to know each other 💖</button><button class="quizOpt" onclick="answerQuiz(false)">Rush into everything ✨</button>
+  </div><button onclick="goStep(3)">Continue → Slideshow 🎞️</button>
+</div>
+
+<div class="card" id="pageSlideshow" style="display:none">
+  <div class="slideshow"><div id="mediaContainer"></div></div>
+  <p class="note">A few moments that caught my attention. 💖</p><button onclick="goStep(4)">Open Letter 💌</button>
+</div>
+
+<div id="mailBox"><h2 class="letterTitle">💌 A Letter For You</h2><div class="letterPaper" id="typing"></div><button onclick="closeLetter()">Close</button><button onclick="goStep(5)">Continue ❤️</button></div>
+
+<div class="card" id="pageStory" style="display:none">
+  <h2 class="glow" style="font-size:24px">Choose Your Path 🌙</h2>
+  <div class="storyBox"><div class="line" id="storyLine">Kabhi Bhopal mein milne ka mauka mila, toh tum kya prefer karogi?  😊</div>
+    <div class="storyActions"><button onclick="choosePath(1)">A simple flower 🌸</button><button onclick="choosePath(2)">Coffee and a conversation ☕</button></div>
+  </div><button onclick="goStep(6)">Go to Proposal 💍</button>
+</div>
+
+<div class="card" id="pageProposal" style="display:none">
+  <div class="proposalScene" id="proposalScene">
+    <div class="sceneHeart">💖</div><div class="sceneSpark s1">✨</div><div class="sceneSpark s2">✨</div><div class="sceneSpark s3">✨</div><div class="sceneSpark s4">✨</div>
+    <div class="coupleStage">
+      <div class="person boy"><div class="head"></div><div class="shirt"></div><div class="body"></div><div class="arm left"></div><div class="arm right"></div><div class="leg left"></div><div class="leg right"></div></div>
+      <div class="ring"></div>
+      <div class="person girl"><div class="hair"></div><div class="head"></div><div class="dress"></div><div class="body"></div><div class="arm left"></div><div class="arm right"></div><div class="leg left"></div><div class="leg right"></div></div>
+    </div>
+    <div class="sceneMessage" id="sceneMessage">Thank you for being open to this little beginning. 💖<br>Let’s take our time and get to know each other. 🌷</div>
+  </div>
+  <h2 id="proposalTitle">Would you like to give us a chance to make 2027 a little more special? ❤️</h2>
+  <button id="yesBtn" onclick="yesAnswer()">I’d like that ❤️</button><button id="noBtn" onclick="noAnswer()">I’d rather not 🤍</button>
+  <div class="note" id="proposalNote">I’ll respect whatever you decide. 🤍</div>
+</div>
+
+<audio id="bgMusic" src="song.mp3" preload="auto" loop></audio>
+
+<script>
+const correctPassword="4ananya";
+const bgTrack="song.mp3";
+
+const timelineItems=[
+ {title:"The first hello 💬",desc:"Kal Instagram par pehli baar baat hui — ek simple si shuruaat."},
+ {title:"A nice first impression 🌷",desc:"Humari pehli conversation achhi lagi, aur tumhe jaanne ki curiosity hui."},
+ {title:"No assumptions 🤍",desc:"Abhi hum ek-dusre ko jaan hi rahe hain; har cheez apne time par."},
+ {title:"A little possibility ✨",desc:"Agar tum bhi comfortable ho, toh baat ko aage badha sakte hain."}
+];
+
+const mediaList = [
+  {type:"video", src:"video4.mp4", caption:"A lovely first impression 💖"},
+  {type:"video", src:"video5.mp4", caption:"A little surprise 💖"},
+  {type:"video", src:"video1.mp4", caption:"Just a Little Something for You 💖", secret:true},
+  {type:"video", src:"video2.mp4", caption:"💖"},
+  {type:"video", src:"video3.mp4", caption:"A little glimpse of your vibe 💖"}
+];
+
+const stepTitles=["Home 🏠","Message 💬","Timeline ✨","Slideshow 🎞️","Letter 💌","Story 🌙","Proposal 💍"];
+const sections=["pageHome","pageMessage","pageTimeline","pageSlideshow","pageStory","pageProposal"];
+const TOTAL_STEPS=7;
+
+let currentStep=0,highestStep=0,isMuted=false,isThemeSoft=false,currentMedia=0,mediaTimer=null,currentVideo=null,proposalDone=false;
+
+const music=document.getElementById("bgMusic"),container=document.getElementById("mediaContainer");
+
+let savedTime=0,wasBgPlayingBeforeLetter=false,typingIndex=0,typingTimer=null;
+
+function requirePassword(){
+ const pass=prompt("Enter Password to Open 💖");
+ if(pass!==correctPassword){alert("Incorrect password.");document.body.innerHTML="<h2 style='color:white;text-align:center'>Access not opened.</h2>";return false}
+ return true;
+}
+
+window.addEventListener("load",()=>{
+ if(!requirePassword())return;
+ initBackgroundParticles();initTimeline();initProgressDots();initMusic();initCursor();setStep(0);
+});
+
+function initBackgroundParticles(){
+ for(let i=0;i<30;i++){const s=document.createElement("div");s.className="sparkle";s.style.top=Math.random()*100+"%";s.style.left=Math.random()*100+"%";s.style.animationDuration=1+Math.random()*2+"s";document.body.appendChild(s)}
+ for(let i=0;i<15;i++){const h=document.createElement("div");h.className="bgHeart";h.textContent="💖";h.style.left=Math.random()*100+"%";h.style.animationDuration=4+Math.random()*4+"s";document.body.appendChild(h)}
+}
+
+function initTimeline(){const grid=document.getElementById("timelineGrid");timelineItems.forEach(item=>{const d=document.createElement("div");d.className="tCard";d.innerHTML=`<div class="tTitle">${item.title}</div><div class="tDesc">${item.desc}</div>`;grid.appendChild(d)})}
+
+function toast(msg){const t=document.createElement("div");t.className="toast";t.textContent=msg;document.getElementById("toastWrap").appendChild(t);setTimeout(()=>t.remove(),3000)}
+
+function burstHearts(x,y,count=18){const hearts=["💖","💗","💘","💞","💓"];for(let i=0;i<count;i++){const p=document.createElement("div");p.className="heartParticle";p.textContent=hearts[Math.floor(Math.random()*hearts.length)];p.style.left=x+"px";p.style.top=y+"px";p.style.setProperty("--dx",(Math.random()*2-1)*180+"px");p.style.setProperty("--dy",(Math.random()*2-1)*180+"px");document.body.appendChild(p);setTimeout(()=>p.remove(),1300)}}
+
+// SINGLE BACKGROUND MUSIC SYSTEM
+
+function initMusic(){
+ music.src=bgTrack;
+ music.loop=true;
+
+ const vol=document.getElementById("volumeSlider");
+ music.volume=Number(vol.value);
+
+ vol.addEventListener("input",()=>{
+   music.volume=Number(vol.value);
+ });
+
+ updateTrackName();
+}
+
+function safePlay(audio){
+ if(!isMuted){
+   audio.play().catch(()=>{});
+ }
+}
+
+function updateTrackName(){
+ document.getElementById("trackName").textContent=bgTrack;
+}
+
+function toggleMute(){
+ isMuted=!isMuted;
+
+ const b=document.getElementById("muteBtn");
+
+ if(isMuted){
+   music.pause();
+   b.textContent="Unmute 🔊";
+ }else{
+   b.textContent="Mute 🔇";
+   safePlay(music);
+ }
+}
+
+function resumeBackgroundMusic(){
+ if(!isMuted){
+   safePlay(music);
+ }
+ updateTrackName();
+}
+
+function toggleTheme(){isThemeSoft=!isThemeSoft;document.body.classList.toggle("theme-soft",isThemeSoft);document.getElementById("themeBtn").textContent=isThemeSoft?"Theme 🌸":"Theme 🌙";toast(isThemeSoft?"Soft theme on 🌸":"Night theme on 🌙")}
+
+function initProgressDots(){document.querySelectorAll(".progressDot").forEach(d=>d.addEventListener("click",()=>goStep(Number(d.dataset.step))))}
+
+function setStep(step){
+ currentStep=step;document.getElementById("progressLabel").textContent=`Step ${step+1}/${TOTAL_STEPS}`;
+ const pct=step/(TOTAL_STEPS-1)*100;document.getElementById("meterFill").style.width=pct+"%";
+ document.querySelectorAll(".progressDot").forEach(d=>{const s=Number(d.dataset.step);d.classList.toggle("active",s===step);d.classList.toggle("done",s<step)});
+ if(step>highestStep){highestStep=step;toast(`Step completed ✅ (${stepTitles[step]})`)}
+ document.getElementById("bannerText").textContent=`Now: ${stepTitles[step]} • Made with love 💖`;
+}
+
+function hideAllSections(){sections.forEach(id=>document.getElementById(id).style.display="none")}
+function showSection(id){document.getElementById(id).style.display="block"}
+
+function goStep(step){
+
+ if(step!==4&&document.getElementById("mailBox").style.display==="block")closeLetter(true);
+
+ stopSlideshow();
+ hideAllSections();
+
+ if(step===0)showSection("pageHome");
+ if(step===1)showSection("pageMessage");
+ if(step===2)showSection("pageTimeline");
+
+ if(step===3){
+   showSection("pageSlideshow");
+   startSlideshow();
+ }
+
+ if(step===4){
+   showSection("pageSlideshow");
+   openLetter();
+ }
+
+ if(step===5)showSection("pageStory");
+ if(step===6)showSection("pageProposal");
+
+ setStep(step);
+
+ if(step!==3&&step!==4&&!isMuted){
+   resumeBackgroundMusic();
+ }
+}
+
+function nextPage(){burstHearts(innerWidth/2,innerHeight/2,22);goStep(1)}
+
+function answerQuiz(correct){if(correct){burstHearts(innerWidth/2,innerHeight/2,20);toast("Exactly — one conversation at a time. 💖")}else toast("No need to rush anything. 😊")}
+
+// SLIDESHOW MUSIC CONTROL
+
+function stopSlideshow(){
+
+ if(mediaTimer){
+   clearTimeout(mediaTimer);
+   mediaTimer=null;
+ }
+
+ if(currentVideo){
+   currentVideo.pause();
+   currentVideo.removeAttribute("src");
+   currentVideo.load();
+   currentVideo=null;
+ }
+}
+
+function startSlideshow(){
+ currentMedia=0;
+ showMedia(0);
+}
+
+function showMedia(index){
+
+ stopSlideshow();
+ container.innerHTML="";
+
+ const item=mediaList[index];
+
+ const cap=document.createElement("div");
+ cap.className="caption";
+ cap.textContent=item.caption||"💖";
+
+ if(item.type==="image"){
+
+   const img=document.createElement("img");
+   img.src=item.src;
+   img.alt="Slideshow image";
+
+   container.append(img,cap);
+
+   resumeBackgroundMusic();
+
+   mediaTimer=setTimeout(nextMedia,5000);
+
+ }else{
+
+   // Pause background music while video plays
+   music.pause();
+
+   const v=document.createElement("video");
+   currentVideo=v;
+   v.src=item.src;
+   v.autoplay=true;
+   v.playsInline=true;
+   v.controls=true;
+
+   container.append(v,cap);
+
+   if(item.secret){
+
+     const s=document.createElement("div");
+     s.className="secretTap";
+     s.textContent="Tap to reveal a secret 💌";
+
+     s.onclick=e=>{
+       burstHearts(e.clientX,e.clientY,15);
+       s.textContent="Let's see where this goes 💖";
+       s.style.cursor="default";
+       s.onclick=null;
+     };
+
+     container.appendChild(s);
+   }
+
+   v.onended=()=>{
+     currentVideo=null;
+
+     // Resume the same background song position
+     resumeBackgroundMusic();
+
+     nextMedia();
+   };
+ }
+}
+
+function nextMedia(){
+ currentMedia=(currentMedia+1)%mediaList.length;
+ showMedia(currentMedia);
+}
+
+const letterText=`Dear Ananya,
+I don't know how to put this perfectly into words, but honestly, I genuinely find you special. There's something about your smile, your style aur jis tarah tum khud ko carry karti ho, that really caught my attention.
+
+Pata nahi tumhe ye sunkar kaisa lagega, but I wanted to be honest about my feelings rather than keeping them to myself.
+
+I know this might be a little unexpected, but dil mein ek baat hai jo tumse poochna chahta hoon.
+
+Would you like to be more than just a friend and give us a chance to start something beautiful together in 2027? ❤️
+
+`;
+
+function openLetter(){
+
+    document.getElementById("mailBox").style.display="block";
+    document.getElementById("typing").textContent="";
+    typingIndex=0;
+
+    // Stop video if letter opens during video
+    if(currentVideo){
+        currentVideo.pause();
+        currentVideo=null;
+    }
+
+    // Resume background song from the same position
+    if(!isMuted){
+        safePlay(music);
+    }
+
+    updateTrackName();
+    setStep(4);
+    startTyping();
+}
+
+function closeLetter(silent=false){
+
+ document.getElementById("mailBox").style.display="none";
+
+ if(typingTimer){
+   clearTimeout(typingTimer);
+   typingTimer=null;
+ }
+
+ // Continue the same background music
+ if(!silent&&wasBgPlayingBeforeLetter){
+   resumeBackgroundMusic();
+ }
+}
+
+function startTyping(){
+ const box=document.getElementById("typing");
+
+ if(typingIndex<letterText.length){
+   box.textContent+=letterText.charAt(typingIndex++);
+   typingTimer=setTimeout(startTyping,28);
+ }
+}
+
+function choosePath(choice){
+ const line=document.getElementById("storyLine");
+
+ if(choice===1)line.textContent="Maybe a walk by Upper Lake, a little coffee, and a flower for you. 🌷☕❤️";
+ else line.textContent="Maybe someday, a coffee by Upper Lake, a little walk, and some lovely conversations? ❤️";
+
+ burstHearts(innerWidth/2,innerHeight/2,12);
+ toast("A sweet little possibility 🌷");
+}
+
+function noAnswer(){
+ if(proposalDone)return;
+
+ document.getElementById("proposalTitle").textContent="Thank you for being honest, Ananya. 🤍";
+ document.getElementById("proposalNote").textContent="No worries at all. I respect your feelings and wish you the very best.";
+ document.getElementById("yesBtn").style.display="none";
+ document.getElementById("noBtn").style.display="none";
+
+ toast("Your answer is respected 🤍");
+}
+
+function yesAnswer(){
+ if(proposalDone)return;
+
+ proposalDone=true;
+
+ const scene=document.getElementById("proposalScene");
+
+ burstHearts(innerWidth/2,innerHeight/2,30);
+ toast("A new conversation begins ❤️");
+
+ document.getElementById("yesBtn").style.display="none";
+ document.getElementById("noBtn").style.display="none";
+
+ document.getElementById("proposalTitle").textContent="I’m glad you’re open to giving this a chance. 💖";
+ document.getElementById("proposalNote").textContent="Let’s take it one conversation at a time. ✨";
+
+ scene.classList.add("accepted");
+
+ setTimeout(()=>{
+   scene.classList.add("showMessage");
+   burstHearts(innerWidth/2,innerHeight/2,24);
+ },1800);
+}
+
+function restartJourney(){
+
+ closeLetter(true);
+ stopSlideshow();
+
+ music.pause();
+ music.currentTime=0;
+
+ highestStep=0;
+ savedTime=0;
+ wasBgPlayingBeforeLetter=false;
+
+ music.src=bgTrack;
+
+ proposalDone=false;
+
+ const scene=document.getElementById("proposalScene");
+ scene.classList.remove("accepted","showMessage");
+
+ document.getElementById("proposalTitle").textContent="Would you like to give us a chance to make 2027 a little more special? ❤️";
+ document.getElementById("proposalNote").textContent="I’ll respect whatever you decide. 🤍";
+
+ document.getElementById("yesBtn").style.display="inline-block";
+ document.getElementById("noBtn").style.display="inline-block";
+
+ goStep(0);
+ toast("Journey restarted 🔁");
+}
+
+function initCursor(){
+ const c=document.getElementById("heartCursor");
+
+ if(matchMedia("(pointer: coarse)").matches){
+   c.style.display="none";
+   return;
+ }
+
+ window.addEventListener("mousemove",e=>{
+   c.style.left=e.clientX+"px";
+   c.style.top=e.clientY+"px";
+ });
+}
+
+const noBtn=document.getElementById("noBtn");
+const proposalBox=document.getElementById("pageProposal");
+
+noBtn.addEventListener("mouseenter",function(){
+
+ const box=proposalBox.getBoundingClientRect();
+ const padding=15;
+
+ const maxX=box.width-noBtn.offsetWidth-padding;
+ const maxY=box.height-noBtn.offsetHeight-padding;
+
+ const randomX=padding+Math.random()*Math.max(0,maxX-padding);
+ const randomY=padding+Math.random()*Math.max(0,maxY-padding);
+
+ noBtn.style.position="absolute";
+ noBtn.style.left=randomX+"px";
+ noBtn.style.top=randomY+"px";
+ noBtn.style.margin="0";
+ noBtn.style.zIndex="1000";
+});
+</script>
+</body>
+</html>
